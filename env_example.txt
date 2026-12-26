@@ -1,0 +1,7 @@
+PORT=4000
+DATABASE_URL=postgresql://user:password@localhost:5432/rydeloop
+RAZORPAY_KEY_ID=rzp_test_xxxxxxxxxxxxx
+RAZORPAY_KEY_SECRET=xxxxxxxxxxxxxxxxxxxx
+RAZORPAY_WEBHOOK_SECRET=whsec_xxxxxxxxxxxx
+DIGILOCKER_API_KEY=your_idfy_or_setu_key
+PLATFORM_FEE_PERCENT=10
